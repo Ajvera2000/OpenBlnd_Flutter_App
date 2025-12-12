@@ -1,0 +1,57 @@
+name: openblind
+description: App de accesibilidad con reconocimiento de voz
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Reconocimiento de voz
+  speech_to_text: ^7.0.0
+
+  # Texto a voz
+  flutter_tts: ^4.0.2
+
+  # Cámara
+  camera: ^0.10.5+9
+
+  # OCR - Reconocimiento de texto (versiones nuevas y compatibles)
+  google_mlkit_text_recognition: ^0.12.0
+
+  # Detección de objetos (versión actual)
+  google_mlkit_object_detection: ^0.12.0
+
+  # Dependencia base de ML Kit (última)
+  google_mlkit_commons: ^0.7.0
+
+  # GPS
+  geolocator: ^11.0.0
+  geocoding: ^3.0.0
+
+  # Permisos
+  permission_handler: ^11.3.1
+
+  # Almacenamiento local
+  shared_preferences: ^2.2.3
+
+  # UI
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon.png"
+  adaptive_icon_background: "#000000"
+  adaptive_icon_foreground: "assets/icon.png"
